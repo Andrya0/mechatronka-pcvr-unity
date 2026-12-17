@@ -1,0 +1,6 @@
+Grab3D / Cozy Space Kit - CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Swift.glb: https://grab3d.com/models/sci-fi/space-drone/
+Wasp.glb: https://grab3d.com/models/sci-fi/space-fighter/
+Atlas.glb: https://grab3d.com/models/sci-fi/cargo-shuttle/

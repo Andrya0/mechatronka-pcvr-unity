@@ -1,0 +1,9 @@
+# Ассеты и лицензии
+
+| Путь или элемент | Автор и лицензия | Использование |
+| --- | --- | --- |
+| Assets/Resources/Visuals/Airframes/Swift.glb, Wasp.glb, Atlas.glb | Grab3D, CC0 1.0 | Модели Space Drone, Space Fighter и Cargo Shuttle из Cozy Space Kit. Сохранены оригинальные PBR-текстуры 2048 × 2048. Используется импортёр Unity glTFast 6.13.1. [Space Drone](https://grab3d.com/models/sci-fi/space-drone/) ? [Space Fighter](https://grab3d.com/models/sci-fi/space-fighter/) ? [Cargo Shuttle](https://grab3d.com/models/sci-fi/cargo-shuttle/) ? [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Assets/Resources/Visuals/Exo2.ttf | The Exo 2 Project Authors, SIL Open Font License 1.1 | Интерфейс Unity с кириллицей. Оригинальный текст лицензии сохранён в UnityProject/Assets/UI/OFL.txt. [Репозиторий шрифта](https://github.com/NDISCOVER/Exo-2.0) · [Файл шрифта в Google Fonts](https://github.com/google/fonts/tree/main/ofl/exo2) |
+| Установка MTR-07, ангар, башни, фазированная антенна, горы, море, небо, панели и маркировка | Авторская процедурная геометрия и материалы проекта | Генерируются скриптами и шейдерами Unity. Резервный плеер использует собственную авторскую геометрию. |
+| Выстрелы, перезарядка, попадания, сигналы и эмбиент | Авторский синтез проекта | Сигналы формируются в Soundscape и DesktopDemo средствами кода. |
+| Unity XR, Input System и Unity UI | Unity Technologies, лицензии соответствующих пакетов | Версии закреплены в Packages/manifest.json, загрузка через Unity Package Manager. [Документация Unity XR](https://docs.unity.com/en-us/engine/6000.3/manual/xr/support/support-packages) |
